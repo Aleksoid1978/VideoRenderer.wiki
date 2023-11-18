@@ -1,2 +1,2 @@
 1. Some AMD adapters show a black screen for 10-bit videos. The problem is related to a bug in processing the P010 format using D3D11 Video Processor.  
-Solution: Uncheck option P010 in the MPC Video Renderer settings window.
+Solution: Uncheck option P010/P16 in the MPC Video Renderer settings window.
