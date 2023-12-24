@@ -1,2 +1,8 @@
-1. Some AMD adapters show a black screen for 10-bit videos. The problem is related to a bug in processing the P010 format using D3D11 Video Processor.  
-Solution: Uncheck option P010/P16 in the MPC Video Renderer settings window.
+1. Interlaced video does not play smoothly at frame rate doubling on high refresh rate displays.
+
+Reason: In order for the video renderer to output more frames than it receives, it is necessary to queue frames. Currently, MPC Video Renderer does not have such functionality.
+
+
+2. Deinterlacing does not work correctly on some AMD graphics adapters.
+
+Reason: Some AMD graphics adapters require Future Frames for the D3D11 video processor. Currently MPC Video Renderer does not support Future Frames.
