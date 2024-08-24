@@ -1,7 +1,9 @@
 Welcome to the VideoRenderer wiki!
 
+[Nightly builds](Nightly-builds)
+
 [Usage](Usage)
 
 [Known Issues](Known-Issues)
 
-[Nightly builds](Nightly-builds)
+[View debug log](View-debug-log)
