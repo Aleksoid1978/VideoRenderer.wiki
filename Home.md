@@ -10,4 +10,4 @@ Welcome to the VideoRenderer wiki!
 
 [View debug log](View-debug-log)
 
-[How to make video lighter or darker?](How-to-make-video-lighter-or-darker)
+[How to make a video lighter or darker](How-to-make-a-video-lighter-or-darker)
