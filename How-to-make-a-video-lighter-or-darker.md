@@ -1,4 +1,4 @@
-How to make video lighter or darker?
+How to make a video lighter or darker?
 
 There are several ways:
 1. You can change the brightness and contrast of the video in the video driver settings. This will work for many video players and many types of video. But once you change it, users often forget about it. We do not recommend this method.
