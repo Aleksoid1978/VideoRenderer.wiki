@@ -14,3 +14,7 @@ Converting P010 to 10-bit RGB texture may not work. Also, brightness and contras
 ***
 
 4. Selecting Texture format equal to "10-bit Integer" or "16-bit Float" may cause some DXVA2/D3D11 Video Processor functions to work incorrectly. The problem may also occur on 10-bit videos, for the default "Auto 8/10-bit Integer". This is a limitation of the video driver. To solve this problem, set Texture format equal to "8-bit Integer".
+
+***
+
+5. On Nvidia video cards with new drivers (572.xx) YUY2 support in MPC Video Renderer for DXVA2 video processor (Direct3D 9) is broken.
